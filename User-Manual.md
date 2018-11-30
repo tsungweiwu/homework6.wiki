@@ -1,0 +1,1 @@
+This user manual will serve as a way of communicating how our interpreter and assembler work for someone who is unfamiliar with C++. 
