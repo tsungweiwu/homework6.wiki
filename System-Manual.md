@@ -1,0 +1,1 @@
+This system manual will serve as a documentation of our architecture and the data structures that we used for each part of this project. 
