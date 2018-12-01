@@ -2,8 +2,8 @@ This user manual will serve as a way of communicating how our interpreter and as
 
 ## How to use this program – ie: how to run C++ programs, make files, etc 
 * things to explain that we didn’t know before this class
-* * vectors
-* * maps
+  * vectors
+  * maps
 * * ASCII vs binary 
 * The project 
 ## How to write source code??? 
