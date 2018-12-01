@@ -1,10 +1,11 @@
 This user manual will serve as a way of communicating how our interpreter and assembler work for someone who is unfamiliar with C++. 
 
 ## How to use this program – ie: how to run C++ programs, make files, etc 
-* things to explain that we didn’t know before this class
+* Things to explain that we didn’t know before this class
   * vectors
   * maps
   * ASCII vs binary 
+  * bitwise math
 * The project 
 * How to write source code??? 
 * Description of what each of the instructions do (down to explaining bitwise math on things like AND)
