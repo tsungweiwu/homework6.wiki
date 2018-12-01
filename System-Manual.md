@@ -10,6 +10,9 @@ ASCII to binary file
 
 
 ## Interpreter
-### Binary file to ASCII conversion (done in HW 5)
-### Uses map to decode ASCII by opcode, addressing flag, and 12 bit addressing (HW 3)
-### Interprets the ASCII (executable) using an accumulator to generate an output (HW 4)
+### Binary file to ASCII conversion
+(HW 5)
+### Uses map to decode ASCII by opcode, addressing flag, and 12 bit addressing
+(HW 3)
+### Interprets the ASCII (executable) using an accumulator to generate an output
+(HW 4)
