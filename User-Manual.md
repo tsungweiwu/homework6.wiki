@@ -6,7 +6,7 @@ This user manual will serve as a way of communicating how our interpreter and as
   * maps
   * ASCII vs binary 
 * The project 
-## How to write source code??? 
+* How to write source code??? 
 * Description of what each of the instructions do (down to explaining bitwise math on things like AND)
 * How the source code gets assembled/interpreted
   * a diagram would be good here
