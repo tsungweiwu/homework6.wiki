@@ -1,4 +1,4 @@
-This system manual will serve as a documentation of our architecture and the data structures that we used for each part of this project.
+This system manual will serve as a documentation of our architecture and the data structures that we used for each part of this project. 
 
 ##  Assembler
 Converts source code to ASCII 0’s and 1’s
